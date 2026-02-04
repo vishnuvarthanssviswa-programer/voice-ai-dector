@@ -9,6 +9,7 @@ def predict(audio_path):
     variance = np.var(mfcc)
 
     if variance < 50:
-        return "AI_GENERATED", round(random.uniform(0.75, 0.95), 2)
+        return "AI_GENERATED", confidence
     else:
-        return "HUMAN", round(random.uniform(0.70, 0.95), 2)
+        return "HUMAN", confidence
+
