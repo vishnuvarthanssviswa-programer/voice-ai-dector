@@ -24,5 +24,7 @@ def detect_voice(data: AudioInput, x_api_key: str = Header(None)):
     return {
         "result": label,
         "confidence": confidence,
-        "language": data.language
+        "language": data.language,
+        "audio_file": audio_path
     }
+
